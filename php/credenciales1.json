@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "turnos-online-472800",
+  "private_key_id": "f1bd0fb4b046f8e45527f4c41a6a6a45755d2c6f",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC4uihdQFWQM4Ro\nv8vwhM/aVRWHL1A0TmbNH/u4zU6SomSCsFsyb/N8EsCLPJ3w+Y9YhE6gaWyJ9OEt\n8FjqWFPfpObI4kbUyWpka91Jg+DJa1JjmDVCJGt3+VcbXu0r/chHxtJs+odDIRjD\n27qoDgRgDn+CwFviSWDr0QPkzzmAULPijeCw5adjyOU4glVl/OoUv1VbgL31T89E\nK3SntladqVmR9OSsVZKJ6TKXBgZ3omXdREdsvWMxUm9GG1ANsi5gSbNCIA2NY2ht\n7B21LRuHhjnrKQv2Uo0zMEbl3D635altjNFqpdcm8ZQGqM6NVqqhkLZRQtNmt9cG\n7kap8lcPAgMBAAECggEAA2QuMTFpALnkEJTo1mm8c8/ZEn9yCQEheQWWdk4/8Yg4\nBoAyBGsyvKXkJrTpBLoILCytpttDSgXBYTmxit0umQNVgKhK0EWXBZtHV5NWEUyT\nmXl7YiikrRyvlonib8rRHk7joRWOXdNMju1Ims+QZqpizpCKf00v5tRnrmUxiI4A\nEMud7hLvlJfYwodTCAZZmbeqm2Dl43fijKwaUQdqmkH6/yer5CO8/RHzaQFDNaFn\nQkv+2X8g7ifP7tBrIrIEMtAhsjbrzzz6Vf0XA+ioDYc2GAK5rx2VPJ+5eTwjKTMk\n4l9BsafeYX0QU0q2xJl6LKu78N/xh1IC6JRRu6EYGQKBgQDpjkS0USQ5y+Ld4JLh\nIUBIU9IXyCFMpvUmgACbx5rBECEIfDu63rCx/smp3kRhV5mJfzixwZ/0sBbPMyC1\nnB7PFxym6zkJlCJU0Hj5zv/XxNilDErK4jdfvIGPVseEZ/FVvfUhWqVG2LXmxTha\nRaPOq+nzMto1IGE2uh1Kn26LFwKBgQDKeqb+RLDw3g7ORrfocEYgceVnxA+hvXgf\n1d2vLffYkwwA+596oDml9zBP0IzU/HE2pXuBxqNaBKyfsVATzkbC71Dl94UrumPQ\nR6XHczVAdWvPH3KM2/LRXDxwE4ICHzxVEMOKR1hTBbCQR0g6RL0VuyiZo/uqBwe+\n2VbSj78uyQKBgQDHazhylk3OI66EMLp5C8EtgJSExdbY8j2kL+tVF+ulKTZrXlhJ\nyNcqRBjAuA2+5+MrKbuo22DOtoPjSw6EwtbzkBJg27uJ2DgwHwkMk5iUDXnGA2bh\nMKKDVhtx3nDhNzczNMzXO+SfR26Zqo/hVFD3qIZLp4H1lr4q0mMsUlE65QKBgQCR\nOH7lBydQ2jMMRzRIBZ6GTqoWTkxX2Kh7TMx+hB2qu2x0mAO904UFP9Dqrc0URSp9\n4xo97dXjDk8xCd9BFUUzMql3BpwAzOIh1AFWl46t+ImmOAvUczwoZFsElzk7hGOl\nLyzP1HPIt9/22uk2wW5MU7u+1hn9zKUFgKQAyRB54QKBgD2b+rAZY6yQ1o1i1Gui\n+A9FL7p9bzrfg4muJbh7qXbce9N72rGtRcgcMNjqAbi8N6zP0CmnpqDOGNUm5tWS\nCr5lymRNr2d0JEgc3FWj04aDb+rODWpTd5s8O/hXAfJlZRlVL3B0X0f/N36WOTej\nAc/K9Xtu6OpbScRu/v/gjpIC\n-----END PRIVATE KEY-----\n",
+  "client_email": "vision-php@turnos-online-472800.iam.gserviceaccount.com",
+  "client_id": "100698363050915111468",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vision-php%40turnos-online-472800.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,362 @@
+{\rtf1\ansi\deff0
+{\fonttbl{\f0 Arial;}{\f1 Calibri;}{\f2 Georgia;}}
+{\colortbl;\red0\green0\blue0;\red199\green168\blue109;\red42\green42\blue42;\red255\green255\blue255;\red128\green128\blue128;}
+
+\f2\fs36\b\qc\cf2 MANUAL DE USUARIO\par
+\fs28\b\qc\cf2 BARBERIA ESTILO (BLEND)\b0\par
+\fs20\qc\cf5 Version 1.1 - 2025\par
+\qc\cf2 ================================================\par
+\par
+
+\f1\fs24\b\cf2 INDICE GENERAL\b0\par
+\par
+\f0\fs18\b 1.\cf2 VISION GENERAL\b0\par
+\f0\fs18\b 2.\cf2 NAVEGACION Y ACCESO\b0\par
+\f0\fs18\b 3.\cf2 REGISTRO DE USUARIO\b0\par
+\f0\fs18\b 4.\cf2 INICIO DE SESION\b0\par
+\f0\fs18\b 5.\cf2 RESERVAR TURNOS\b0\par
+\f0\fs18\b 6.\cf2 GESTION DE TURNOS\b0\par
+\f0\fs18\b 7.\cf2 COMENTARIOS Y RESENAS\b0\par
+\f0\fs18\b 8.\cf2 TIENDA Y COMPRAS\b0\par
+\f0\fs18\b 9.\cf2 PANEL ADMINISTRATIVO\b0\par
+\f0\fs18\b 10.\cf2 PANEL SUPERADMIN\b0\par
+\f0\fs18\b 11.\cf2 CONSEJOS Y SOLUCIONES\b0\par
+\f0\fs18\b 12.\cf2 INFORMACION DE CONTACTO\b0\par
+\f0\fs18\b 13.\cf2 GUIA DE FOTOS Y FOOTER\b0\par
+\par
+
+\page\f1\fs28\b\cf2 1. VISION GENERAL\b0\par
+\par
+\f0\fs20\b Objetivo del Sistema:\b0\par
+\f0\fs18 Sistema web para reservar turnos de barberia, gestionar servicios, comprar productos y administrar la operacion del negocio.\par
+\par
+\f0\fs20\b Perfiles de Usuario:\b0\par
+\f0\fs18 • \b Cliente:\b0 Navega, se registra, reserva turnos, compra y comenta\par
+\f0\fs18 • \b Administrador:\b0 Gestiona calendario, servicios y barberos\par
+\f0\fs18 • \b Superadministrador:\b0 Control total: ventas, ingresos, clientes y configuracion\par
+\par
+\f0\fs20\b Requisitos del Sistema:\b0\par
+\f0\fs18 • Navegador web moderno (Chrome, Firefox, Edge)\par
+\f0\fs18 • JavaScript habilitado\par
+\f0\fs18 • Conexion a internet\par
+\par
+\f1\fs24\b\cf2 2. NAVEGACION Y ACCESO\b0\par
+\par
+\f0\fs20\b Pagina Principal:\b0\par
+\f0\fs18 • URL: index.php\par
+\f0\fs18 • Menu principal: Inicio, Servicios, Tienda, Peluqueros, Contactos, Login\par
+\f0\fs18 • Secciones destacadas: Servicios, Sobre Nosotros, Comentarios\par
+\par
+\f0\fs20\b Navegacion para Usuarios Registrados:\b0\par
+\f0\fs18 • URL: php/index2.php\par
+\f0\fs18 • Menu: Inicio, Servicios, Ver Turno, Tienda, Contacto\par
+\f0\fs18 • Acceso a reservas y gestion personal\par
+\par
+\f1\fs22\b\cf3 [FOTO 1: Captura de pantalla de la pagina principal]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 3. REGISTRO DE USUARIO\b0\par
+\par
+\f0\fs20\b Proceso de Registro:\b0\par
+\f0\fs18 1. Acceder a php/registro.php\par
+\f0\fs18 2. Completar formulario con datos personales\par
+\f0\fs18 3. Presionar boton "Registrarme"\par
+\f0\fs18 4. Sistema valida y confirma registro\par
+\par
+\f0\fs20\b Campos Requeridos:\b0\par
+\f0\fs18 • Nombre completo\par
+\f0\fs18 • Apellido\par
+\f0\fs18 • Fecha de nacimiento\par
+\f0\fs18 • Numero de telefono\par
+\f0\fs18 • Correo electronico (unico)\par
+\f0\fs18 • Contrasena segura\par
+\par
+\f0\fs20\b Validaciones:\b0\par
+\f0\fs18 • Correo no puede estar registrado previamente\par
+\f0\fs18 • Todos los campos son obligatorios\par
+\f0\fs18 • Formato de correo valido\par
+\par
+\f1\fs22\b\cf3 [FOTO 2: Formulario de registro completo]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 4. INICIO DE SESION\b0\par
+\par
+\f0\fs20\b Acceso al Sistema:\b0\par
+\f0\fs18 1. Navegar a php/login.php\par
+\f0\fs18 2. Ingresar correo electronico\par
+\f0\fs18 3. Ingresar contrasena\par
+\f0\fs18 4. Presionar "Ingresar al Portal"\par
+\par
+\f0\fs20\b Caracteristicas de Seguridad:\b0\par
+\f0\fs18 • Boton para mostrar/ocultar contrasena\par
+\f0\fs18 • Validacion de credenciales\par
+\f0\fs18 • Redireccion automatica segun rol\par
+\par
+\f0\fs20\b Post-Login:\b0\par
+\f0\fs18 • Menu personalizado con nombre de usuario\par
+\f0\fs18 • Acceso a funciones exclusivas\par
+\f0\fs18 • Opcion de cerrar sesion\par
+\par
+\f1\fs22\b\cf3 [FOTO 3: Pantalla de login y menu de usuario]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 5. RESERVAR TURNOS\b0\par
+\par
+\f0\fs20\b Acceso a Reservas:\b0\par
+\f0\fs18 • Requiere sesion activa\par
+\f0\fs18 • URL: php/index2.php\par
+\f0\fs18 • Formulario integrado en la pagina\par
+\par
+\f0\fs20\b Campos del Formulario:\b0\par
+\f0\fs18 \b Obligatorios:\b0\par
+\f0\fs18   - Fecha del turno (selector de calendario)\par
+\f0\fs18   - Hora del turno\par
+\f0\fs18   - Tipo de servicio\par
+\f0\fs18   - Descripcion del corte deseado\par
+\f0\fs18   - Metodo de pago\par
+\par
+\f0\fs18 \b Opcionales:\b0\par
+\f0\fs18   - Barbero preferido\par
+\f0\fs18   - Confirmacion por WhatsApp\par
+\f0\fs18   - Servicio adicional (segunda cita)\par
+\par
+\f0\fs20\b Restricciones del Sistema:\b0\par
+\f0\fs18 • No se permiten reservas los domingos\par
+\f0\fs18 • Horario de atencion: 10:00 a 18:00\par
+\f0\fs18 • Un turno activo por usuario\par
+\f0\fs18 • Sena requerida para metodos no efectivo\par
+\par
+\f0\fs20\b Proceso de Confirmacion:\b0\par
+\f0\fs18 1. Validacion de datos\par
+\f0\fs18 2. Registro en base de datos\par
+\f0\fs18 3. Generacion de comprobante PDF\par
+\f0\fs18 4. Notificacion de exito\par
+\par
+\f1\fs22\b\cf3 [FOTO 4: Formulario de reserva con todos los campos]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 6. GESTION DE TURNOS\b0\par
+\par
+\f0\fs20\b Consulta de Turnos:\b0\par
+\f0\fs18 • URL: php/ver_turno.php\par
+\f0\fs18 • Visualizacion de turno activo\par
+\f0\fs18 • Opciones de edicion (segun implementacion)\par
+\par
+\f0\fs20\b Informacion Mostrada:\b0\par
+\f0\fs18 • Fecha y hora del turno\par
+\f0\fs18 • Servicio contratado\par
+\f0\fs18 • Barbero asignado\par
+\f0\fs18 • Estado del turno\par
+\f0\fs18 • Metodo de pago\par
+\par
+\f1\fs22\b\cf3 [FOTO 5: Pantalla de gestion de turnos]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 7. COMENTARIOS Y RESENAS\b0\par
+\par
+\f0\fs20\b Seccion de Comentarios:\b0\par
+\f0\fs18 • Ubicacion: index.php (seccion "Comentarios")\par
+\f0\fs18 • Visualizacion publica de comentarios\par
+\f0\fs18 • Sistema de reacciones (corazon, risa, sorpresa)\par
+\par
+\f0\fs20\b Agregar Comentario:\b0\par
+\f0\fs18 • Requiere sesion activa\par
+\f0\fs18 • Boton "Agregar Comentario"\par
+\f0\fs18 • Procesamiento via php/comen.php\par
+\f0\fs18 • Confirmacion de envio\par
+\par
+\f0\fs20\b Para Usuarios No Registrados:\b0\par
+\f0\fs18 • Mensaje para iniciar sesion\par
+\f0\fs18 • Enlace directo a login\par
+\par
+\f1\fs22\b\cf3 [FOTO 6: Seccion de comentarios y formulario]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 8. TIENDA Y COMPRAS\b0\par
+\par
+\f0\fs20\b Catalogo de Productos:\b0\par
+\f0\fs18 • URL: php/tienda.php\par
+\f0\fs18 • Grid de productos con imagenes\par
+\f0\fs18 • Informacion: nombre, descripcion, precio\par
+\f0\fs18 • Boton "Comprar" por producto\par
+\par
+\f0\fs20\b Carrito de Compras:\b0\par
+\f0\fs18 • URL: php/carrito.php\par
+\f0\fs18 • Tabla con productos seleccionados\par
+\f0\fs18 • Cantidad, precio unitario, subtotal\par
+\f0\fs18 • Total general\par
+\f0\fs18 • Opciones: eliminar item, vaciar carrito\par
+\par
+\f0\fs20\b Proceso de Compra:\b0\par
+\f0\fs18 1. Agregar productos al carrito\par
+\f0\fs18 2. Revisar carrito\par
+\f0\fs18 3. Finalizar compra (php/finalizar_compra.php)\par
+\f0\fs18 4. Generacion de venta y detalle\par
+\f0\fs18 5. Limpieza del carrito\par
+\f0\fs18 6. Redireccion a historial\par
+\par
+\f0\fs20\b Historial de Compras:\b0\par
+\f0\fs18 • URL: php/historial_compras.php\par
+\f0\fs18 • Listado de compras realizadas\par
+\f0\fs18 • Detalle de productos y montos\par
+\par
+\f1\fs22\b\cf3 [FOTO 7: Tienda, carrito y proceso de compra]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 9. PANEL ADMINISTRATIVO\b0\par
+\par
+\f0\fs20\b Acceso y Permisos:\b0\par
+\f0\fs18 • Requiere rol "admin"\par
+\f0\fs18 • URL: php/panel_admin.php\par
+\f0\fs18 • Menu administrativo especializado\par
+\par
+\f0\fs20\b Funcionalidades Principales:\b0\par
+\f0\fs18 \b Calendario de Turnos:\b0\par
+\f0\fs18   - Vista embebida (calendario_fc.html)\par
+\f0\fs18   - Gestion de citas\par
+\f0\fs18   - Control de disponibilidad\par
+\par
+\f0\fs18 \b Gestion de Servicios:\b0\par
+\f0\fs18   - URL: php/servicio_admin.php\par
+\f0\fs18   - Agregar nuevos servicios\par
+\f0\fs18   - Editar precios\par
+\f0\fs18   - Eliminar servicios\par
+\f0\fs18   - Gestion de servicios extra\par
+\par
+\f0\fs18 \b Gestion de Barberos:\b0\par
+\f0\fs18   - Agregar barberos\par
+\f0\fs18   - Editar especialidades\par
+\f0\fs18   - Cambiar estados (activo/inactivo/vacaciones)\par
+\f0\fs18   - Eliminar barberos\par
+\par
+\f1\fs22\b\cf3 [FOTO 8: Panel Admin - Calendario y gestion]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 10. PANEL SUPERADMIN\b0\par
+\par
+\f0\fs20\b Acceso y Permisos:\b0\par
+\f0\fs18 • Requiere rol "superadmin"\par
+\f0\fs18 • Control total del sistema\par
+\f0\fs18 • Acceso a todas las funcionalidades\par
+\par
+\f0\fs20\b Modulos Principales:\b0\par
+\f0\fs18 \b Ventas e Ingresos:\b0\par
+\f0\fs18   - URL: php/ingresos.php y php/ventas.php\par
+\f0\fs18   - Graficos de ingresos por dia\par
+\f0\fs18   - Tablas de productos mas vendidos\par
+\f0\fs18   - Detalle de ventas por cliente\par
+\f0\fs18   - Totales generales\par
+\par
+\f0\fs18 \b Gestion de Clientes:\b0\par
+\f0\fs18   - URL: php/clientes.php\par
+\f0\fs18   - Listado completo de usuarios\par
+\f0\fs18   - Informacion de contacto\par
+\f0\fs18   - Historial de actividad\par
+\par
+\f0\fs18 \b Tienda Administrativa:\b0\par
+\f0\fs18   - URL: php/tienda_admin.php\par
+\f0\fs18   - Gestion de productos\par
+\f0\fs18   - Control de inventario\par
+\f0\fs18   - Actualizacion de precios\par
+\par
+\f0\fs18 \b Gestion Avanzada de Barberos:\b0\par
+\f0\fs18   - URL: php/gestion_b.php\par
+\f0\fs18   - Cambio de estado con motivo\par
+\f0\fs18   - Gestion de sueldos\par
+\f0\fs18   - Opiniones de clientes por barbero\par
+\par
+\f1\fs22\b\cf3 [FOTO 9: Panel Superadmin - Dashboard completo]\cf2\b0\par
+\par
+
+\f1\fs24\b\cf2 11. CONSEJOS Y SOLUCIONES\b0\par
+\par
+\f0\fs20\b Problemas Comunes:\b0\par
+\f0\fs18 \b No puedo reservar turno:\b0\par
+\f0\fs18   - Verificar que tengas sesion iniciada\par
+\f0\fs18   - Completar todos los campos obligatorios\par
+\f0\fs18   - No seleccionar domingos\par
+\f0\fs18   - Ingresar sena si el metodo no es efectivo\par
+\par
+\f0\fs18 \b No puedo comentar:\b0\par
+\f0\fs18   - Iniciar sesion primero\par
+\f0\fs18   - Verificar que el formulario este completo\par
+\par
+\f0\fs18 \b Problemas con compras:\b0\par
+\f0\fs18   - Verificar que el carrito no este vacio\par
+\f0\fs18   - Asegurar sesion activa al finalizar\par
+\f0\fs18   - Revisar metodo de pago\par
+\par
+\f0\fs20\b Mejores Practicas:\b0\par
+\f0\fs18 • Cerrar sesion al terminar\par
+\f0\fs18 • No compartir credenciales\par
+\f0\fs18 • Mantener datos actualizados\par
+\f0\fs18 • Revisar confirmaciones de turnos\par
+\par
+
+\f1\fs24\b\cf2 12. INFORMACION DE CONTACTO\b0\par
+\par
+\f0\fs20\b Datos de Contacto:\b0\par
+\f0\fs18 • \b Telefono:\b0 443-643-8903\par
+\f0\fs18 • \b Email:\b0 info@barberiaestilo.com\par
+\f0\fs18 • \b Instagram:\b0 https://www.instagram.com/kevin477_/\par
+\par
+\f0\fs20\b Horarios de Atencion:\b0\par
+\f0\fs18 • Lunes a Jueves: 9:00 - 20:00\par
+\f0\fs18 • Viernes: 9:00 - 20:00\par
+\f0\fs18 • Sabado: 9:00 - 16:00\par
+\f0\fs18 • Domingo: Cerrado\par
+\par
+
+\f1\fs24\b\cf2 13. GUIA DE FOTOS Y FOOTER\b0\par
+\par
+\f0\fs20\b Como Agregar Fotos:\b0\par
+\f0\fs18 1. Ubicar cursor en cada marcador [FOTO X: ...]\par
+\f0\fs18 2. Insertar > Imagenes > Este dispositivo\par
+\f0\fs18 3. Seleccionar captura de pantalla\par
+\f0\fs18 4. Ajustar tamano y posicion\par
+\f0\fs18 5. Aplicar formato deseado\par
+\par
+\f0\fs20\b Sugerencias de Capturas:\b0\par
+\f0\fs18 • Pagina principal completa\par
+\f0\fs18 • Formularios con datos de ejemplo\par
+\f0\fs18 • Pantallas de confirmacion\par
+\f0\fs18 • Menus y navegacion\par
+\f0\fs18 • Paneles administrativos\par
+\par
+\f0\fs20\b Pie de Pagina del Manual:\b0\par
+\f0\fs18 • Insertar > Pie de pagina\par
+\f0\fs18 • Incluir: Copyright, contacto, version\par
+\f0\fs18 • Mantener consistencia visual\par
+\par
+
+\f1\fs24\b\cf2 ANEXO: RUTAS DE REFERENCIA\b0\par
+\par
+\f0\fs18 \b Paginas Principales:\b0\par
+\f0\fs18 • Inicio publico: index.php\par
+\f0\fs18 • Inicio usuario: php/index2.php\par
+\f0\fs18 • Login: php/login.php\par
+\f0\fs18 • Registro: php/registro.php\par
+\par
+\f0\fs18 \b Gestion de Turnos:\b0\par
+\f0\fs18 • Reservar: php/reservar_turno.php\par
+\f0\fs18 • Ver turno: php/ver_turno.php\par
+\par
+\f0\fs18 \b Tienda:\b0\par
+\f0\fs18 • Catalogo: php/tienda.php\par
+\f0\fs18 • Carrito: php/carrito.php\par
+\f0\fs18 • Finalizar: php/finalizar_compra.php\par
+\f0\fs18 • Historial: php/historial_compras.php\par
+\par
+\f0\fs18 \b Administracion:\b0\par
+\f0\fs18 • Panel Admin: php/panel_admin.php\par
+\f0\fs18 • Servicios: php/servicio_admin.php\par
+\f0\fs18 • Ventas: php/ventas.php\par
+\f0\fs18 • Ingresos: php/ingresos.php\par
+\f0\fs18 • Clientes: php/clientes.php\par
+\f0\fs18 • Barberos: php/gestion_b.php\par
+\par
+
+\qc\cf2 ================================================\par
+\qc\cf5 Manual de Usuario - Barberia Estilo (BLEND)\par
+\qc\cf5 Version 1.1 - 2025\par
+}
